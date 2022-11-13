@@ -2,9 +2,9 @@
 
 _TODO: Add a short description of the GraphQL API_
 
-## Diagrams
+## Schema
 
-_TODO: Add diagrams of GraphQL API_
+_TODO: Add the schema of the GraphQL API_
 
 ## Usage Scenarios
 
