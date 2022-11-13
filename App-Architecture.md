@@ -2,10 +2,6 @@
 
 _TODO Add short description_
 
+## Diagrams
 
-***
-
-
-## Diagram
-
-_TODO Add architecture diagram_
+_TODO Add architecture diagram(s)_
