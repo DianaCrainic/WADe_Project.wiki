@@ -24,7 +24,7 @@
     2. [Ciprian Daniș][22]
     3. [Ioan Sava][23]
 
-[1]: <https://github.com/DianaCrainic/WADe_Project/wiki/Home> 
+[1]: <https://github.com/DianaCrainic/WADe_Project/wiki> 
 [2]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design>
 [3]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#architecture>
 [4]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#description>
