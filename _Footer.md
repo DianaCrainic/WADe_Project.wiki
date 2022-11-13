@@ -1,1 +1,6 @@
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="#">#project</a> &nbsp; <a href="#">#infoiasi</a> &nbsp; <a href="#">#wade</a> &nbsp; <a href="#">#web</a>
+&nbsp;&nbsp;&nbsp;&nbsp; [\#project][1] &nbsp; [\#infoiasi][2] &nbsp; [\#wade][3] &nbsp; [\#web][4]
+
+[1]: https://github.com/DianaCrainic/WADe_Project "Project"
+[2]: https://www.info.uaic.ro/ "FII"
+[3]: https://profs.info.uaic.ro/~busaco/teach/courses/wade/index.html "WADe"
+[4]: https://profs.info.uaic.ro/~busaco/teach/courses/web/ "Web"
