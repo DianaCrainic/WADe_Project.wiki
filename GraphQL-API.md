@@ -1,5 +1,3 @@
-# Key Points
-
 ## Description
 
 _TODO: Add a short description of the GraphQL API_
