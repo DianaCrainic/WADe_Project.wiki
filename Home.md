@@ -1,6 +1,6 @@
 Welcome to the WADe_Project wiki!
 
-Here we document everything regarding the **cryk** (**cry**ptocurrency **k**nowledge manager) [WADe project][1], from its design to main components of its implementation. 
+Here we document everything regarding the ***cryk*** (***cry***ptocurrency ***k***nowledge manager) [WADe project][1], from its design to main components of its implementation. 
 Below are a few useful links:
 - [Project repository][2]
 - [Trello board][3]
