@@ -9,4 +9,4 @@ Below are a few useful links:
 [1]: <https://profs.info.uaic.ro/~busaco/teach/courses/wade/projects/index.html> "WADe Projects"
 [2]: <https://github.com/DianaCrainic/WADe_Project>
 [3]: <https://trello.com/b/AFFzbTV6/wade-project-cryk>
-[4]: <https://w3c.github.io/scholarly-html/>
+[4]: <https://github.com/DianaCrainic/WADe_Project/blob/technical_report/technical_report/cryk_technical_report.html>
