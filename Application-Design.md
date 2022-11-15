@@ -6,7 +6,7 @@ _TODO Add short description_
 
 ## Diagrams
 
-_TODO Add architecture diagram(s)_
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/architecture/Architecture.png|alt=Architecture]]
 
 ***
 
