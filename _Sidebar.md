@@ -14,7 +14,7 @@
         - [Description][12]
     5. [Data/Task Flows][13]
         - [Description][14]
-2. [GraphQL API][15]
+2. [GraphQL schema][15]
     1. [Description][16]
     2. [Schema][17]
     3. [Usage Scenarios][18]
