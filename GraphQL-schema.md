@@ -1,10 +1,10 @@
 ## Description
 
-_TODO: Add a short description of the GraphQL API_
+_TODO: Add a short description of the GraphQL schema_
 
 ## Schema
 
-_TODO: Add the schema of the GraphQL API_
+_TODO: Add the schema of the GraphQL schema_
 
 ## Usage Scenarios
 
