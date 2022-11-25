@@ -29,11 +29,7 @@ _TODO Add C4 diagrams_
 
 # Users & Use Cases
 
-## Final Users
-
 _TODO Provide a short description of the final users_
-
-## Use Cases
 
 _TODO Add a few UML diagrams detailing use cases of the application_
 
