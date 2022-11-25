@@ -2,9 +2,18 @@
 
 ## Description
 
-_TODO Add short description_
+The application architecture is based on microservices, with two microservices: _**Cryptocurrency service**_ and _**News service**_.
 
-## Diagrams
+1. _**Cryptocurrency service**_  is a service whose responsibility is to manage cryptocurrencies. It consists of an [AWS Lambda](https://aws.amazon.com/lambda/) function that performs various SPARQL queries (e.g. `SELECT`, `INSERT`, `DELETE`) on an [Amazon Neptune](https://aws.amazon.com/neptune/) database. The database contains RDF triples that model knowledge about existing cryptocurrencies and their (meta-)data. These RDF triples are loaded into the database through [Amazon Neptune Bulk Loader](https://docs.aws.amazon.com/neptune/latest/userguide/bulk-load.html) (an external file uploaded to an [Amazon S3](https://aws.amazon.com/s3/) bucket will be loaded). Both the lambda function and the database runs within the same VPC (security reasons).
+2. _**News service**_ is a service whose responsibility is to manage news about cryptocurrencies. It consists of an [AWS Lambda](https://aws.amazon.com/lambda/) function that performs various SPARQL queries (e.g. `SELECT`, `INSERT`, `DELETE`) on an [Amazon Neptune](https://aws.amazon.com/neptune/) database, like _**Cryptocurrency service**_. The database contains RDF triples that model knowledge about crypto news. Both the lambda function and the database runs within the same VPC (security reasons).
+
+The execution of the lambda functions associated with the microservices is triggered by calling the GraphQL API provided by [AWS AppSync](https://aws.amazon.com/appsync/). Depending on the query or mutation that was called, the lambda function of the corresponding microservice will be executed. See [GraphQL API: Schema](https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#schema) for the schema structure of the GraphQL API.
+
+A React client will call the GraphQL API and display the received data in a Single Page Application. An [Amazon S3](https://aws.amazon.com/s3/) bucket is used to store the static files built from the React application. The bucket is enabled for static hosting and is made public so the files can be accessed by the website endpoint. The website is served through an [Amazon CloudFront](https://aws.amazon.com/cloudfront/) distribution (a content delivery network (CDN) service built for high performance, security, and developer convenience). 
+
+The access to the application's features is controlled using [Amazon Cognito](https://aws.amazon.com/cognito/). See [Application-Design: Users & Use Cases](https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#users--use-cases) to learn more about the user types of the application as well as the features they can access.
+
+## High-level diagram
 
 [[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/architecture/Architecture.png|alt=Architecture]]
 
