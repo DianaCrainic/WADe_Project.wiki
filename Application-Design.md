@@ -32,7 +32,6 @@ _TODO Add C4 diagrams_
 There are 2 types of users: the **unauthenticated user** and the **admin** (which it is an authenticated user with more permissions).
 The final user, which in this case is an **unauthenticated user** can:
 - visualize the list of the existing cryptocurrencies, action which includes the following:
-    - view the evolution of the desired cryptocurrency
     - compare 2 desired cryptocurrencies based on various criteria
     - view the volume of the desired cryptocurrency
     - view the relevant news about the desired cryptocurrency
