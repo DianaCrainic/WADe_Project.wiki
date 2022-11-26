@@ -1,6 +1,8 @@
 ## Description
 
-_TODO: Add a short description of the GraphQL API_
+Application data can be accessed and manipulated through a GraphQL API. Each query or mutation call from the API will be directed to the corresponding microservice, depending on the entity (```Cryptocurrency```/```CryptoNews```) associated with the operation.
+
+This section presents the GraphQL API scheme provided by the application, various usage scenarios as well as some pragmatic case studies.
 
 ## Schema
 
