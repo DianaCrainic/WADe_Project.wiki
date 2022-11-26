@@ -31,7 +31,8 @@ _TODO Add C4 diagrams_
 
 _TODO Provide a short description of the final users_
 
-_TODO Add a few UML diagrams detailing use cases of the application_
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/use-case/UsersUseCaseDiagram.png|alt=UsersUseCaseDiagram]]
+
 
 ***
 
