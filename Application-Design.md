@@ -46,6 +46,7 @@ The **admin** can perform the following actions, in addition to those that the u
 - update a piece of news about a cryptocurrency
 - delete a piece of news about a cryptocurrency
 
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/use-case/UsersUseCaseDiagram.png|alt=UsersUseCaseDiagram]]
 
 
 ***
