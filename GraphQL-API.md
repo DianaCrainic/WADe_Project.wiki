@@ -126,6 +126,7 @@ query GetAllDetailsAboutCryptocurrency($id: ID!) {
 ```
 
 #### Variables
+
 ```json
 {
     "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
@@ -176,6 +177,7 @@ query GetSomeDetailsAboutCryptocurrency($id: ID!) {
 ```
 
 #### Variables
+
 ```json
 {
     "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
@@ -198,7 +200,7 @@ query GetSomeDetailsAboutCryptocurrency($id: ID!) {
 }
 ```
 
-### Retrieve cryptocurrencies in a paginated fashion
+### Retrieve cryptocurrencies in a paginated mode
 
 #### Query
 
@@ -235,6 +237,315 @@ query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0) {
                 "description": "DoA, relaunched by someone else and dead again."
             }
         ]
+    }
+}
+```
+
+### Create a cryptocurrency
+
+#### Mutation
+
+```graphql
+mutation CreateCryptocurrency($cryptocurrency: CreateCryptocurrencyInput!) {
+    createCryptocurrency(createCryptocurrencyInput: $cryptocurrency) {
+        id
+        symbol
+        description
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "cryptocurrency": {
+        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+        "symbol": "EDGE",
+        "description": "EDGE: A I2P-Centric Gaming Crypto-Currency v.1.0"
+    }
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "createCryptocurrency": {
+            "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+            "symbol": "EDGE",
+            "description": "EDGE: A I2P-Centric Gaming Crypto-Currency v.1.0"
+        }
+    }
+}
+```
+
+### Update an existing cryptocurrency
+
+#### Mutation
+
+```graphql
+mutation UpdateCryptocurrency($cryptocurrency: UpdateCryptocurrencyInput!) {
+    updateCryptocurrency(updateCryptocurrencyInput: $cryptocurrency) {
+        id
+        symbol
+        description
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "cryptocurrency": {
+        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+        "description": "New description"
+    }
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "updateCryptocurrency": {
+            "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+            "symbol": "EDGE",
+            "description": "New description"
+        }
+    }
+}
+```
+
+### Remove an existing cryptocurrency
+
+#### Mutation
+
+```graphql
+mutation RemoveCryptocurrency($id: ID!) {
+    removeCryptocurrency(id: $id) {
+        id
+        symbol
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "removeCryptocurrency": {
+            "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+            "symbol": "EDGE"
+        }
+    }
+}
+```
+
+### Retrieve the news about a specific cryptocurrency
+
+#### Query
+
+```graphql
+query GetNewsAboutCryptocurrency($id: ID!) {
+    cryptoNews(cryptocurrencyId: $id) {
+        id
+        title
+        body
+        about {
+            id
+            symbol
+        }
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "cryptoNews": [
+            {
+                "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+                "title": "Crypto news title",
+                "body": "Crypto news body",
+                "about": [
+                    {
+                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+                        "symbol": "EDGE"
+                    }
+                ]
+            },
+            {
+                "id": "81f6ad2b-2363-4fae-bc26-c0af072de06f",
+                "title": "Breaking news title",
+                "body": "Breaking news body",
+                "about": [
+                    {
+                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+                        "symbol": "EDGE"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+#### Create a piece of news
+
+#### Mutation
+
+```graphql
+mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
+    createCryptoNews(createCryptoNewsInput: $cryptoNews) {
+        id
+        title
+        body
+        about {
+            id
+            symbol
+        }
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "cryptoNews": {
+        "title": "Crypto news title",
+        "body": "Crypto news body",
+        "about": [
+            "D0016a183-ba27-4f55-bb91-25a81e70754f"
+        ]
+    }
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "createCryptoNews": {
+            "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+            "title": "Crypto news title",
+            "body": "Crypto news body",
+            "about": [
+                {
+                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+                    "symbol": "EDGE"
+                }
+            ]
+        }
+    }
+}
+```
+
+#### Update an existing piece of news
+
+#### Mutation
+
+```graphql
+mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
+    updateCryptoNews(updateCryptoNewsInput: $cryptoNews) {
+        id
+        title
+        body
+        about {
+            id
+            symbol
+        }
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "cryptoNews": {
+        "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+        "title": "New title"
+    }
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "updateCryptoNews": {
+            "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+            "title": "New title",
+            "body": "Crypto news body",
+            "about": [
+                {
+                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
+                    "symbol": "EDGE"
+                }
+            ]
+        }
+    }
+}
+```
+
+#### Remove an existing piece of news
+
+#### Mutation
+
+```graphql
+mutation RemoveCryptoNews($id: ID!) {
+    removeCryptoNews(id: $id) {
+        id
+        title
+        body
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5"
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "removeCryptoNews": {
+            "id": "643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+            "title": "New title",
+            "body": "Crypto news body"
+        }
     }
 }
 ```
