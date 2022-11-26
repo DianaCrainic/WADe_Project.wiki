@@ -29,10 +29,8 @@ _TODO Add C4 diagrams_
 
 # Users & Use Cases
 
-_TODO Provide a short description of the final users_
-
 There are 2 types of users: the **unauthenticated user** and the **admin** (which it is an authenticated user with more permissions).
-The **unauthenticated user** can:
+The final user, which in this case is an **unauthenticated user** can:
 - visualize the list of the existing cryptocurrencies, action which includes the following:
     - view the evolution of the desired cryptocurrency
     - compare 2 desired cryptocurrencies based on various criteria
