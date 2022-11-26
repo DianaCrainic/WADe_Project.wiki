@@ -31,6 +31,23 @@ _TODO Add C4 diagrams_
 
 _TODO Provide a short description of the final users_
 
+There are 2 types of users: the **unauthenticated user** and the **admin** (which it is an authenticated user with more permissions).
+The **unauthenticated user** can:
+- visualize the list of the existing cryptocurrencies, action which includes the following:
+    - view the evolution of the desired cryptocurrency
+    - compare 2 desired cryptocurrencies based on various criteria
+    - view the volume of the desired cryptocurrency
+    - view the relevant news about the desired cryptocurrency
+- export the data in the desired format
+
+The **admin** can perform the following actions, in addition to those that the unauthenticated user can do:
+- create a new desired cryptocurrency
+- update the desired cryptocurrency
+- delete the desired cryptocurrency
+- create a piece of news about a cryptocurrency
+- update a piece of news about a cryptocurrency
+- delete a piece of news about a cryptocurrency
+
 [[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/use-case/UsersUseCaseDiagram.png|alt=UsersUseCaseDiagram]]
 
 
