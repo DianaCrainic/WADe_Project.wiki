@@ -8,8 +8,6 @@
     2. [Main Modules][6]
         - [C4 Diagrams][7]
     3. [Users & Use Cases][8]
-        - [Final Users][9]
-        - [Use Cases][10]
     4. [I/O Data Formats][11]
         - [Description][12]
     5. [Data/Task Flows][13]
@@ -32,8 +30,6 @@
 [6]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#main-modules>
 [7]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#c4-diagrams>
 [8]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#users--use-cases>
-[9]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#final-users>
-[10]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#use-cases>
 [11]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#io-data-formats>
 [12]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#description-1>
 [13]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#datatask-flows>
