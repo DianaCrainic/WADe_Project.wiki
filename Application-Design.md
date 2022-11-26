@@ -23,7 +23,17 @@ The access to the application's features is controlled using [Amazon Cognito](ht
 
 ## C4 Diagrams
 
-_TODO Add C4 diagrams_
+### Level 1
+
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level1.png|alt=C4DiagramLevel2]]
+
+### Level 2
+
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level2.png|alt=C4DiagramLevel2]]
+
+### Level 3
+
+[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level3.png|alt=C4DiagramLevel3]]
 
 ***
 
