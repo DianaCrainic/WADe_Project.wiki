@@ -4,7 +4,7 @@ _TODO: Add a short description of the GraphQL API_
 
 ## Schema
 
-_TODO: Add the schema of the GraphQL API_
+https://github.com/DianaCrainic/WADe_Project/blob/graphql-schema/graphql-api-resources/schema.graphql#L1-L89
 
 ## Usage Scenarios
 
