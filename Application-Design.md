@@ -64,7 +64,7 @@ The **admin** can perform the following actions, in addition to those that the u
 
 ## Description
 
-_TODO: Identify and provide some details about the data formats used_
+For the Cryptocurrency Service, a file in the format <strong>n-triples</strong> (with extension <em>.nt</em>) is loaded from an Amazon S3 bucket in Amazon Neptune. The lambdas query Neptune using <strong>SPARQL</strong> and receive the result as <strong>RDF</strong> and/or <strong>JSON</strong>. The front-end sends <strong>JSON</strong> with a GraphQL query to AWS AppSync. AppSync then sends the query further, to the corresponding lambda of the operation. The lambda sends back to the client <strong>JSON(-LD)</strong>. The webpage presents to the user data in <strong>JSON-LD</strong>, <strong>RDFa</strong> formats and allows them to export it as a <em>.csv</em> file.
 
 ***
 
