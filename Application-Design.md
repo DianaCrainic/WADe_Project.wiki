@@ -71,8 +71,10 @@ For the Cryptocurrency Service, a file in the format <strong>n-triples</strong> 
 # Data/Task Flows
 
 The first data flow diagram describes how a user gets to view data about a cryptocurrency, which was previously created by an admin.
+
 [[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/data-flow-diagram/DataFlowDiagram1.png|alt=DataFlowDiagram1]]
 
 In the second data flow diagram, it can be depicted the process by which a user gets to read the news associated with a cryptocurrency, news that has been added by an admin.
+
 [[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/data-flow-diagram/DataFlowDiagram2.png|alt=DataFlowDiagram2]]
 
