@@ -11,8 +11,6 @@
     4. [I/O Data Formats][11]
         - [Description][12]
     5. [Data/Task Flows][13]
-        - [Description][14]
-        - [Diagrams][24]
 2. [GraphQL API][15]
     1. [Description][16]
     2. [Schema][17]
