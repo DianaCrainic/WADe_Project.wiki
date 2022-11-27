@@ -4,7 +4,8 @@ TODO: Add unordered list of contributions to project
 
 ## Ciprian Daniș
 
-TODO: Add unordered list of contributions to project
+* Created and structured a public GitHub Wiki for recording the project progress.
+* Contributed to the technical report: C4 diagrams for levels 1, 2 and 3, data sources, linked data principles, I/O data formats.
 
 ## Ioan Sava
 
