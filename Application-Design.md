@@ -74,6 +74,8 @@ For the Cryptocurrency Service, a file in the format <strong>n-triples</strong> 
 
 _TODO Offer details on the data/task flows of the application_
 
+## Diagrams
+
 [[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/data-flow-diagram/DataFlowDiagram1.png|alt=DataFlowDiagram1]]
 [[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/data-flow-diagram/DataFlowDiagram2.png|alt=DataFlowDiagram2]]
 
