@@ -1,11 +1,14 @@
-## Diana-Isabela Crainic
-
-TODO: Add unordered list of contributions to project
-
 ## Ciprian Daniș
 
 * Created and structured a public GitHub Wiki for recording the project progress.
 * Contributed to the technical report: C4 diagrams for levels 1, 2 and 3, data sources, linked data principles, I/O data formats.
+
+
+## Diana-Isabela Crainic
+
+* Created the technical report, designed it, and contributed to the sections: Abstract, Introduction, Used Technologies, Diagrams, and Conclusions.
+* Created Use Case Diagram and Data Flow Diagrams.
+
 
 ## Ioan Sava
 
