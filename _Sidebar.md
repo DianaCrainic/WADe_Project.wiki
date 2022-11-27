@@ -12,6 +12,7 @@
         - [Description][12]
     5. [Data/Task Flows][13]
         - [Description][14]
+        - [Diagrams][24]
 2. [GraphQL API][15]
     1. [Description][16]
     2. [Schema][17]
@@ -43,3 +44,4 @@
 [21]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
 [22]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
 [23]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
+[24]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design#diagrams>
