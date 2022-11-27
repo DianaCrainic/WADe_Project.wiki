@@ -15,7 +15,7 @@ The access to the application's features is controlled using [Amazon Cognito](ht
 
 ## High-level diagram
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/architecture/Architecture.png|alt=Architecture]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/architecture/Architecture.png|alt=Architecture]]
 
 ***
 
@@ -25,15 +25,15 @@ The access to the application's features is controlled using [Amazon Cognito](ht
 
 ### Level 1
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level1.png|alt=C4DiagramLevel2]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/c4/C4_diagram-Level1.png|alt=C4DiagramLevel2]]
 
 ### Level 2
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level2.png|alt=C4DiagramLevel2]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/c4/C4_diagram-Level2.png|alt=C4DiagramLevel2]]
 
 ### Level 3
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/c4/C4_diagram-Level3.png|alt=C4DiagramLevel3]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/c4/C4_diagram-Level3.png|alt=C4DiagramLevel3]]
 
 ***
 
@@ -55,7 +55,7 @@ The **admin** can perform the following actions, in addition to those that the u
 - update a piece of news about a cryptocurrency
 - delete a piece of news about a cryptocurrency
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/use-case/UsersUseCaseDiagram.png|alt=UsersUseCaseDiagram]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/use-case/UsersUseCaseDiagram.png|alt=UsersUseCaseDiagram]]
 
 
 ***
@@ -76,6 +76,6 @@ _TODO Offer details on the data/task flows of the application_
 
 ## Diagrams
 
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/data-flow-diagram/DataFlowDiagram1.png|alt=DataFlowDiagram1]]
-[[https://github.com/DianaCrainic/WADe_Project/blob/diagrams/diagrams/data-flow-diagram/DataFlowDiagram2.png|alt=DataFlowDiagram2]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/data-flow-diagram/DataFlowDiagram1.png|alt=DataFlowDiagram1]]
+[[https://github.com/DianaCrainic/WADe_Project/blob/main/diagrams/data-flow-diagram/DataFlowDiagram2.png|alt=DataFlowDiagram2]]
 
