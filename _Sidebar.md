@@ -17,8 +17,8 @@
     3. [Usage Scenarios][18]
     4. [Case Studies][19]
 3. [Contributions][20]
-    1. [Diana-Isabela Crainic][21]
-    2. [Ciprian Daniș][22]
+    1. [Ciprian Daniș][22]
+    2. [Diana-Isabela Crainic][21]
     3. [Ioan Sava][23]
 
 [1]: <https://github.com/DianaCrainic/WADe_Project/wiki> 
