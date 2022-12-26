@@ -33,11 +33,11 @@ type Cryptocurrency {
     distributionScheme: DistributionScheme
 }
 
-type ProtectionSchemeInput {
+input ProtectionSchemeInput {
     id: ID!
 }
 
-type DistributionSchemeInput {
+input DistributionSchemeInput {
     id: ID!
 }
 
