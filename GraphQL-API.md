@@ -33,11 +33,11 @@ type Cryptocurrency {
     distributionScheme: DistributionScheme
 }
 
-input ProtectionSchemeInput {
+type ProtectionSchemeInput {
     id: ID!
 }
 
-input DistributionSchemeInput {
+type DistributionSchemeInput {
     id: ID!
 }
 
@@ -70,22 +70,25 @@ input UpdateCryptoCurrencyInput {
 type CryptoNews {
     id: ID!
     title: String!
-    body: String # https://schema.org/articleBody
+    body: String! # https://schema.org/articleBody
     about: [Cryptocurrency!]!
 }
 
-input CreateCryptoNewsInput {
+input CryptocurrencyInput {
     id: ID!
+}
+
+input CreateCryptoNewsInput {
     title: String!
     body: String!
-    about: [Cryptocurrency!]!
+    about: [CryptocurrencyInput!]!
 }
 
 input UpdateCryptoNewsInput {
     id: ID!
     title: String
     body: String
-    about: [Cryptocurrency!]
+    about: [CryptocurrencyInput!]
 }
 
 type Query {
@@ -225,6 +228,7 @@ query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0) {
 ```
 
 #### Variables
+
 ```json
 {
     "limit": 2,
@@ -376,7 +380,6 @@ query GetNewsAboutCryptocurrency($id: ID!) {
         body
         about {
             id
-            symbol
         }
     }
 }
@@ -402,8 +405,7 @@ query GetNewsAboutCryptocurrency($id: ID!) {
                 "body": "Crypto news body",
                 "about": [
                     {
-                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
-                        "symbol": "EDGE"
+                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
                     }
                 ]
             },
@@ -413,8 +415,7 @@ query GetNewsAboutCryptocurrency($id: ID!) {
                 "body": "Breaking news body",
                 "about": [
                     {
-                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
-                        "symbol": "EDGE"
+                        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
                     }
                 ]
             }
@@ -435,7 +436,6 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
         body
         about {
             id
-            symbol
         }
     }
 }
@@ -449,7 +449,9 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
         "title": "Crypto news title",
         "body": "Crypto news body",
         "about": [
-            "D0016a183-ba27-4f55-bb91-25a81e70754f"
+            { 
+                "id": "D0016a183-ba27-4f55-bb91-25a81e70754f" 
+            }
         ]
     }
 }
@@ -466,8 +468,7 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
             "body": "Crypto news body",
             "about": [
                 {
-                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
-                    "symbol": "EDGE"
+                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
                 }
             ]
         }
@@ -487,7 +488,6 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
         body
         about {
             id
-            symbol
         }
     }
 }
@@ -515,8 +515,7 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
             "body": "Crypto news body",
             "about": [
                 {
-                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
-                    "symbol": "EDGE"
+                    "id": "D0016a183-ba27-4f55-bb91-25a81e70754f"
                 }
             ]
         }
