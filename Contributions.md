@@ -12,6 +12,12 @@
 
 ## Ioan Sava
 
+### Design & Architecture
 * Designed the service-oriented architecture of the web application to be developed.
 * Created the schema for the GraphQL API provided by the project, including various usage examples and pragmatic case studies.
 * Contributed to the technical report: architecture and libraries.
+
+### Solution
+* Initialized the nodejs services (`cryptocurrency-service` and `news-service`)
+* Implemented get cryptocurrency by id query
+* Implemented get cryptocurrencies query
