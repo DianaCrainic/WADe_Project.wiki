@@ -21,3 +21,6 @@
 * Initialized the nodejs services (`cryptocurrency-service` and `news-service`)
 * Implemented get cryptocurrency by id query
 * Implemented get cryptocurrencies query
+* Implemented create cryptocurrency mutation
+* Implemented update cryptocurrency mutation
+* Implemented remove cryptocurrency mutation
