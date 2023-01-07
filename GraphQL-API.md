@@ -9,13 +9,11 @@ This section presents the GraphQL API scheme provided by the application, variou
 ```graphql
 # https://doacc.github.io/doacc.xml#ProtectionScheme
 type ProtectionScheme {
-    id: ID!
     description: String
 }
 
 # https://doacc.github.io/doacc.xml#DistributionScheme
 type DistributionScheme {
-    id: ID!
     description: String
 }
 
@@ -33,16 +31,7 @@ type Cryptocurrency {
     distributionScheme: DistributionScheme
 }
 
-type ProtectionSchemeInput {
-    id: ID!
-}
-
-type DistributionSchemeInput {
-    id: ID!
-}
-
 input CreateCryptocurrencyInput {
-    id: ID!
     symbol: String!
     description: String
     blockReward: String
@@ -50,11 +39,9 @@ input CreateCryptocurrencyInput {
     totalCoins: String
     source: String
     website: String
-    protectionScheme: ProtectionSchemeInput
-    distributionScheme: DistributionSchemeInput
 }
 
-input UpdateCryptoCurrencyInput {
+input UpdateCryptocurrencyInput {
     id: ID!
     description: String
     blockReward: String
@@ -62,8 +49,6 @@ input UpdateCryptoCurrencyInput {
     totalCoins: String
     source: String
     website: String
-    protectionScheme: ProtectionSchemeInput
-    distributionScheme: DistributionSchemeInput
 }
 
 # https://schema.org/NewsArticle
@@ -100,7 +85,7 @@ type Query {
 
 type Mutation {
     createCryptocurrency(createCryptocurrencyInput: CreateCryptocurrencyInput!): Cryptocurrency!
-    updateCryptoCurrency(updateCryptoCurrencyInput: UpdateCryptoCurrencyInput!): Cryptocurrency!
+    updateCryptocurrency(updateCryptocurrencyInput: UpdateCryptocurrencyInput!): Cryptocurrency!
     removeCryptocurrency(id: ID!): Cryptocurrency!
 
     createCryptoNews(createCryptoNewsInput: CreateCryptoNewsInput!): CryptoNews!
