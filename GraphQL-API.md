@@ -112,11 +112,9 @@ query GetAllDetailsAboutCryptocurrency($id: ID!) {
         source
         website
         protectionScheme {
-            id
             description
         }
         distributionScheme {
-            id
             description
         }
     }
@@ -146,11 +144,9 @@ query GetAllDetailsAboutCryptocurrency($id: ID!) {
             "source": "https://github.com/EDGE-dev/EDGE",
             "website": null,
             "protectionScheme": {
-                "id": "D77046ffc-8771-4a19-b23d-2118bbfbd901",
                 "description": "Interest"
             },
             "distributionScheme": {
-                "id": "Dc10c93fb-f7ec-40cd-a06e-7890686f6ef8",
                 "description": "Dissemination via proof of work"
             }
         }
@@ -259,7 +255,6 @@ mutation CreateCryptocurrency($cryptocurrency: CreateCryptocurrencyInput!) {
 ```json
 {
     "cryptocurrency": {
-        "id": "D0016a183-ba27-4f55-bb91-25a81e70754f",
         "symbol": "EDGE",
         "description": "EDGE: A I2P-Centric Gaming Crypto-Currency v.1.0"
     }
@@ -352,7 +347,6 @@ mutation RemoveCryptocurrency($id: ID!) {
     }
 }
 ```
-
 ### Retrieve the news about a specific cryptocurrency
 
 #### Query
