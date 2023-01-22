@@ -9,6 +9,15 @@
 * Created the technical report, designed it, and contributed to the sections: Abstract, Introduction, Used Technologies, Diagrams, and Conclusions.
 * Created Use Case Diagram and Data Flow Diagrams.
 
+### Solution
+* Initialized the React project `cryk-ui`
+* `cryk-ui`
+  * Created the Cryptocurrencies page
+  * Created the Cryptocurrencies Information page
+  * Integrated get cryptocurrency by id query
+  * Created pagination on the Cryptocurrencies page
+* `cryptocurrency-service`
+  * Implemented get cryptocurrencies information query
 
 ## Ioan Sava
 
