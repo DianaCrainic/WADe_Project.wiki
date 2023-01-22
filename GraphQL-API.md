@@ -25,6 +25,7 @@ type Cryptocurrency {
     blockReward: String
     blockTime: Int
     totalCoins: String
+    dateFounded: String
     source: String
     website: String
     protectionScheme: ProtectionScheme
@@ -37,6 +38,7 @@ input CreateCryptocurrencyInput {
     blockReward: String
     blockTime: Int
     totalCoins: String
+    dateFounded: String
     source: String
     website: String
 }
@@ -47,6 +49,7 @@ input UpdateCryptocurrencyInput {
     blockReward: String
     blockTime: Int
     totalCoins: String
+    dateFounded: String
     source: String
     website: String
 }
@@ -54,26 +57,22 @@ input UpdateCryptocurrencyInput {
 # https://schema.org/NewsArticle
 type CryptoNews {
     id: ID!
-    title: String!
+    title: String! # https://schema.org/headline
     body: String! # https://schema.org/articleBody
-    about: [Cryptocurrency!]!
-}
-
-input CryptocurrencyInput {
-    id: ID!
+    about: [ID!]! 
 }
 
 input CreateCryptoNewsInput {
     title: String!
     body: String!
-    about: [CryptocurrencyInput!]!
+    about: [ID!]!
 }
 
 input UpdateCryptoNewsInput {
     id: ID!
     title: String
     body: String
-    about: [CryptocurrencyInput!]
+    about: [ID!]
 }
 
 type Query {
