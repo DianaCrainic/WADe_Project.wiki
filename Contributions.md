@@ -19,8 +19,15 @@
 
 ### Solution
 * Initialized the nodejs services (`cryptocurrency-service` and `news-service`)
-* Implemented get cryptocurrency by id query
-* Implemented get cryptocurrencies query
-* Implemented create cryptocurrency mutation
-* Implemented update cryptocurrency mutation
-* Implemented remove cryptocurrency mutation
+* `cryptocurrency-service` 
+  * Implemented get cryptocurrency by id query
+  * Implemented get cryptocurrencies query
+  * Implemented create cryptocurrency mutation
+  * Implemented update cryptocurrency mutation
+  * Implemented remove cryptocurrency mutation
+* `cryk-ui`
+  * Displayed visualizations
+    * Pie Chart that includes the distribution of cryptocurrencies by protection scheme
+    * Line Chart that includes a timeline with the number of coins founded over time
+    * Bar Chart containing the total number of coins for each cryptocurrency on the current page
+    * Bar Chart containing the block time for each cryptocurrency on the current page
