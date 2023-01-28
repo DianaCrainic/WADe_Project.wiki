@@ -1,11 +1,25 @@
 ## Ciprian Daniș
 
+### Design & Architecture
 * Created and structured a public GitHub Wiki for recording the project progress.
 * Contributed to the technical report: C4 diagrams for levels 1, 2 and 3, data sources, linked data principles, I/O data formats.
 
+### Solution
+* `news-service`
+  * Implemented get news by cryptocurrency id query
+  * Implemented get news by id query (not exported in the schema, but used by mutations)
+  * Implemented create news mutation
+  * Implemented update news mutation
+  * Implemented delete news mutation
+  * Implemented get news count query (used for pagination in UI)
+* `cryk-ui`
+  * Implemented fetching and pagination of news in cryptocurrency details page
+  * Created components for handling news service mutations
+  * Implemented input validation for create and update news mutations
 
 ## Diana-Isabela Crainic
 
+### Design & Architecture
 * Created the technical report, designed it, and contributed to the sections: Abstract, Introduction, Used Technologies, Diagrams, and Conclusions.
 * Created Use Case Diagram and Data Flow Diagrams.
 
