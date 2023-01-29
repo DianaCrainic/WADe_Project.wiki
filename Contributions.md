@@ -42,7 +42,7 @@
 
 ### Solution
 * Initialized the nodejs services (`cryptocurrency-service` and `news-service`)
-* `cryptocurrency-service` 
+* `cryptocurrencies-service` 
   * Implemented get cryptocurrency by id query
   * Implemented get cryptocurrencies query
   * Implemented create cryptocurrency mutation
@@ -54,3 +54,9 @@
     * Line Chart that includes a timeline with the number of coins founded over time
     * Bar Chart containing the total number of coins for each cryptocurrency on the current page
     * Bar Chart containing the block time for each cryptocurrency on the current page
+* Infrastructure
+  * Created an Amazon Lambda Function for `cryptocurrencies-service` that query an Amazon Neptune Database via a SPARQL endpoint
+  * Created an Amazon Lambda Function for `news-service` that query an Amazon Neptune Database via a SPARQL endpoint
+  * Created an AWS AppSync to expose the GraphQL API (the previously created lambda functions are called behind the scenes)
+  * Uploaded the React application in an S3 bucket and hosted the website
+  * Served the website through an Amazon CloudFront distribution
