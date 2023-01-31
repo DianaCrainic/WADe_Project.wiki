@@ -60,3 +60,4 @@
   * Created an AWS AppSync to expose the GraphQL API (the previously created lambda functions are called behind the scenes)
   * Uploaded the React application in an S3 bucket and hosted the website
   * Served the website through an Amazon CloudFront distribution
+  * Implemented authentication through Amazon Cognito
