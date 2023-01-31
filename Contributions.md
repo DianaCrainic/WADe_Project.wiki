@@ -54,6 +54,7 @@
     * Line Chart that includes a timeline with the number of coins founded over time
     * Bar Chart containing the total number of coins for each cryptocurrency on the current page
     * Bar Chart containing the block time for each cryptocurrency on the current page
+  * Authentication
 * Infrastructure
   * Created an Amazon Lambda Function for `cryptocurrencies-service` that query an Amazon Neptune Database via a SPARQL endpoint
   * Created an Amazon Lambda Function for `news-service` that query an Amazon Neptune Database via a SPARQL endpoint
