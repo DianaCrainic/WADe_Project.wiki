@@ -16,6 +16,9 @@
   * Implemented fetching and pagination of news in cryptocurrency details page
   * Created components for handling news service mutations
   * Implemented input validation for create and update news mutations
+* Technical report
+  * considerations regarding the designed/reused RDF-based knowledge model(s)
+  * pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
 
 ## Diana-Isabela Crainic
 
@@ -32,6 +35,7 @@
   * Created pagination on the Cryptocurrencies page
 * `cryptocurrency-service`
   * Implemented get cryptocurrencies information query
+* Technical report
 
 ## Ioan Sava
 
