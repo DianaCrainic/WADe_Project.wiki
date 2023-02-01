@@ -29,13 +29,17 @@
 ### Solution
 * Initialized the React project `cryk-ui`
 * `cryk-ui`
-  * Created the Cryptocurrencies page
-  * Created the Cryptocurrencies Information page
-  * Integrated get cryptocurrency by id query
-  * Created pagination on the Cryptocurrencies page
+  * Created the Cryptocurrencies, Cryptocurrencies Information, 404 pages
+  * Implemented fetching and pagination of cryptocurrencies on the cryptocurrencies page
+  * Implemented validations for displaying information on the cryptocurrencies information page
+  * Created components for handling cryptocurrency service mutations
+  * Implemented input validation for create and update cryptocurrency mutations
+  * Integrated delete cryptocurrency mutation in cryptocurrency card
 * `cryptocurrency-service`
   * Implemented get cryptocurrencies information query
 * Technical report
+  * Project progress with respect to the initial goals, requirements, and projected outcome
+  * User guide of the developed solution
 
 ## Ioan Sava
 
