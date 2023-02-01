@@ -27,8 +27,8 @@
 * Created Use Case Diagram and Data Flow Diagrams.
 
 ### Solution
+* Initialized the React project `cryk-ui`
 * `cryk-ui`
-  * Initialized the React project
   * Created the Cryptocurrencies, Cryptocurrencies Information, 404 pages
   * Implemented fetching and pagination of cryptocurrencies on the cryptocurrencies page
   * Implemented validations for displaying information on the cryptocurrencies information page
