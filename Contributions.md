@@ -62,3 +62,6 @@
   * Uploaded the React application in an S3 bucket and hosted the website
   * Served the website through an Amazon CloudFront distribution
   * Implemented authentication through Amazon Cognito
+* Technical report
+  * Video demonstration
+  * Technical aspects concerning the implemented API(s) according to the proposed Web system architecture
