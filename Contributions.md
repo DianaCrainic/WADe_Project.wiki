@@ -17,8 +17,8 @@
   * Created components for handling news service mutations
   * Implemented input validation for create and update news mutations
 * Technical report
-  * considerations regarding the designed/reused RDF-based knowledge model(s)
-  * pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
+  * Considerations regarding the designed/reused RDF-based knowledge model(s)
+  * Pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
 
 ## Diana-Isabela Crainic
 
