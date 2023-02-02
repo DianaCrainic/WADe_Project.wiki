@@ -7,7 +7,17 @@ Below are a few useful links:
 - [Scholarly HTML][4] technical report
 - [NEW] [User guide][5]
 - [NEW] Video Demonstration:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pmf_N8g0-Bo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+<center>
+  <iframe 
+    width="560" height="315" 
+    src="https://www.youtube.com/embed/pmf_N8g0-Bo" 
+    title="YouTube video player" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    allowfullscreen>
+  </iframe>
+</center>
+
 - [NEW] [Application main page][6]
 - [NEW] [Visualizations][7]
 
