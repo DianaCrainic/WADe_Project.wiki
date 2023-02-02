@@ -19,6 +19,7 @@
 * Technical report
   * Considerations regarding the designed/reused RDF-based knowledge model(s)
   * Pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
+* Added new technical report sections and resources to wiki
 
 ## Diana-Isabela Crainic
 
