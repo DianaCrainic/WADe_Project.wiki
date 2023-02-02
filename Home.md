@@ -6,17 +6,17 @@ Below are a few useful links:
 - [Trello board][3]
 - [Scholarly HTML][4] technical report
 - [NEW] [User guide][5]
-- [NEW] [Video Demonstration][6]
-- [NEW] [Application main page][7]
-- [NEW] [Visualizations][8]
+- [NEW] Video Demonstration:
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pmf_N8g0-Bo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+- [NEW] [Application main page][6]
+- [NEW] [Visualizations][7]
 
 [1]: <https://profs.info.uaic.ro/~busaco/teach/courses/wade/projects/index.html> "WADe Projects"
 [2]: <https://github.com/DianaCrainic/WADe_Project>
 [3]: <https://trello.com/b/AFFzbTV6/wade-project-cryk>
 [4]: <https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/cryk_technical_report.html>
 [5]: <https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/user_guide/user_guide.html>
-[6]: <https://www.youtube.com/watch?v=pmf_N8g0-Bo>
-[7]: <https://tinyurl.com/cryk-main-page>
-[8]: <https://tinyurl.com/cryk-visualizations>
+[6]: <https://tinyurl.com/cryk-main-page>
+[7]: <https://tinyurl.com/cryk-visualizations>
 
 ![QR Code](https://github.com/DianaCrainic/WADe_Project/blob/deployment/resources/main-page-qr-code.png)
