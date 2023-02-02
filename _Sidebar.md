@@ -19,10 +19,13 @@
 3. [Project Progress][20]
 4. [Technical aspects concerning the implemented API][21]
 5. [Used RDF-based Knowledge Models][22]
-7. [Contributions][23]
-    1. [Ciprian Daniș][24]
-    2. [Diana-Isabela Crainic][25]
-    3. [Ioan Sava][26]
+6. [External Data/Knowledge Sources][23]
+    1. [Pragmatic Use][24]
+    2. [SPARQL][25]
+7. [Contributions][26]
+    1. [Ciprian Daniș][27]
+    2. [Diana-Isabela Crainic][28]
+    3. [Ioan Sava][29]
 
 [1]: <https://github.com/DianaCrainic/WADe_Project/wiki> 
 [2]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design>
@@ -44,7 +47,10 @@
 [20]: <https://github.com/DianaCrainic/WADe_Project/wiki/Project-Progress>
 [21]: <https://github.com/DianaCrainic/WADe_Project/wiki/Technical-aspects-concerning-the-implemented-API>
 [22]: <https://github.com/DianaCrainic/WADe_Project/wiki/Used-RDF-based-Knowledge-Models>
-[23]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
-[24]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
-[25]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
-[26]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
+[23]: <https://github.com/DianaCrainic/WADe_Project/wiki/External-Data-Knowledge-Sources>
+[24]: <https://github.com/DianaCrainic/WADe_Project/wiki/External-Data-Knowledge-Sources#pragmatic-use>
+[25]: <https://github.com/DianaCrainic/WADe_Project/wiki/External-Data-Knowledge-Sources#sparql>
+[26]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
+[27]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
+[28]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
+[29]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
