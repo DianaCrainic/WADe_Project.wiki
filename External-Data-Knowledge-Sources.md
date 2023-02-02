@@ -11,9 +11,9 @@ Below are some examples of non-trivial SPARQL queries used to interact with the 
    #### Get Paginated Cryptocurrencies
 
    ```sparql
-   PREFIX doacc: &lt;http://purl.org/net/bel-epa/doacc#&gt;
-   PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
-   PREFIX elements: &lt;http://purl.org/dc/elements/1.1/&gt;
+   PREFIX doacc: <http://purl.org/net/bel-epa/doacc#>
+   PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+   PREFIX elements: <http://purl.org/dc/elements/1.1/>
    SELECT DISTINCT ?id ?symbol ?v3 ?v4 ?v5 ?v6 ?v7 ?v8 ?v9 ?v10r ?v102 ?v11r 
    ?v112
    WHERE {
@@ -43,9 +43,9 @@ Below are some examples of non-trivial SPARQL queries used to interact with the 
    #### Get Cryptocurrency by Id
 
    ```sparql
-   PREFIX doacc: &lt;http://purl.org/net/bel-epa/doacc#&gt;
-   PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
-   PREFIX elements: &lt;http://purl.org/dc/elements/1.1/&gt;
+   PREFIX doacc: <http://purl.org/net/bel-epa/doacc#>
+   PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+   PREFIX elements: <http://purl.org/dc/elements/1.1/>
    SELECT DISTINCT givenId ?symbol ?v3 ?v4 ?v5 ?v6 ?v7 ?v8 ?v9 ?v10r ?v102 ?v11r 
    ?v112
    WHERE {
@@ -72,8 +72,8 @@ Below are some examples of non-trivial SPARQL queries used to interact with the 
    #### Get Cryptocurrencies Count
 
    ```sparql
-   PREFIX doacc:    &lt;http://purl.org/net/bel-epa/doacc#&gt;
-   PREFIX rdf:      &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
+   PREFIX doacc:    <http://purl.org/net/bel-epa/doacc#>
+   PREFIX rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
    SELECT (COUNT(?id) AS ?totalCount)
    WHERE {
        ?id rdf:type doacc:Cryptocurrency 
@@ -89,9 +89,9 @@ Although the *news* service does not interact with any external data (the entrie
    #### Get Paginated News for Cryptocurrency
 
    ```sparql
-   PREFIX schema: &lt;http://schema.org/&gt;
-   PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
-   PREFIX elements: &lt;http://purl.org/dc/elements/1.1/&gt;
+   PREFIX schema: <http://schema.org/>
+   PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+   PREFIX elements: <http://purl.org/dc/elements/1.1/>
    SELECT DISTINCT ?id ?v2 ?v3 ?v4
    WHERE {
        ?id rdf:type schema:NewsArticle.
@@ -112,9 +112,9 @@ Although the *news* service does not interact with any external data (the entrie
    #### Get News Count for a Cryptocurrency
 
    ```sparql
-   PREFIX schema: &lt;http://schema.org/&gt;
-   PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
-   PREFIX elements: &lt;http://purl.org/dc/elements/1.1/&gt;
+   PREFIX schema: <http://schema.org/>
+   PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+   PREFIX elements: <http://purl.org/dc/elements/1.1/>
    SELECT (COUNT(?id) AS ?totalCount)
    WHERE {
        ?id rdf:type schema:NewsArticle .
