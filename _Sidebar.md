@@ -17,10 +17,11 @@
     3. [Usage Scenarios][18]
     4. [Case Studies][19]
 3. [Project Progress][20]
-4. [Contributions][21]
-    1. [Ciprian Daniș][22]
-    2. [Diana-Isabela Crainic][23]
-    3. [Ioan Sava][24]
+4. [Technical aspects concerning the implemented API][21]
+7. [Contributions][22]
+    1. [Ciprian Daniș][23]
+    2. [Diana-Isabela Crainic][24]
+    3. [Ioan Sava][25]
 
 [1]: <https://github.com/DianaCrainic/WADe_Project/wiki> 
 [2]: <https://github.com/DianaCrainic/WADe_Project/wiki/Application-Design>
@@ -40,7 +41,8 @@
 [18]: <https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#usage-scenarios>
 [19]: <https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#case-studies>
 [20]: <https://github.com/DianaCrainic/WADe_Project/wiki/Project-Progress>
-[21]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
-[22]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
-[23]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
-[24]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
+[21]: <<https://github.com/DianaCrainic/WADe_Project/wiki/Technical-aspects-concerning-the-implemented-API>
+[22]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
+[23]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
+[24]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
+[25]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
