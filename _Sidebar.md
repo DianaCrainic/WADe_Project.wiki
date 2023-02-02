@@ -39,8 +39,8 @@
 [17]: <https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#schema>
 [18]: <https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#usage-scenarios>
 [19]: <https://github.com/DianaCrainic/WADe_Project/wiki/GraphQL-API#case-studies>
-[20]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
-[21]: <https://github.com/DianaCrainic/WADe_Project/wiki/Project-Progress>
+[20]: <https://github.com/DianaCrainic/WADe_Project/wiki/Project-Progress>
+[21]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions>
 [22]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#diana-isabela-crainic>
 [23]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ciprian-dani%C8%99>
 [24]: <https://github.com/DianaCrainic/WADe_Project/wiki/Contributions#ioan-sava>
