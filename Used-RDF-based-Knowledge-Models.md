@@ -2,8 +2,20 @@ In the application, we make use, for cryptocurrencies, of the RDF-based knowledg
 
 * RDFa constructs observed in cryptocurrencies page:
 
-   
+   #### Showcase of RDFa constructs in cryptocurrencies page - fig. 1
+
+   [[https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/images/rdfa-cryptocurrencies1.png|alt=CryptocurrenciesRDFa1]]
+
+   #### Showcase of RDFa constructs in cryptocurrencies page - fig. 2
+
+   [[https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/images/rdfa-cryptocurrencies2.png|alt=CryptocurrenciesRDFa2]]
 
 * RDFa constructs observed in cryptocurrency information page:
 
-   
+   #### Showcase of RDFa constructs in cryptocurrency information page - fig. 1
+
+   [[https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/images/rdfa-cryptoinformation1.png|alt=CryptoInformationRDFa1]]
+
+   #### Showcase of RDFa constructs in cryptocurrency information page - fig. 2
+
+   [[https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/images/rdfa-cryptoinformation2.png|alt=CryptoInformationRDFa2]]
