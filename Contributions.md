@@ -66,6 +66,7 @@
     * Line Chart that includes a timeline with the number of coins founded over time
     * Bar Chart containing the total number of coins for each cryptocurrency on the current page
     * Bar Chart containing the block time for each cryptocurrency on the current page
+    * Area Chart containing the historical prices of a cryptocurrency as well as the results of a DCA investment for that cryptocurrency
   * Authentication
 * Infrastructure
   * Created an Amazon Lambda Function for `cryptocurrencies-service` that query an Amazon Neptune Database via a SPARQL endpoint
