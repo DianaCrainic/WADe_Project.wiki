@@ -16,7 +16,7 @@
   * Implemented fetching and pagination of news in cryptocurrency details page
   * Created components for handling news service mutations
   * Implemented input validation for create and update news mutations
-  * Added sanitization for `title` and `body` fields when creating/updating a new news card
+  * Added sanitization for `title` and `body` fields when creating/updating a news card
 * Technical report
   * Considerations regarding the designed/reused RDF-based knowledge model(s)
   * Pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
