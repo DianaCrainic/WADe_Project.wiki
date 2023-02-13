@@ -6,7 +6,7 @@
 
 ### Solution
 * `news-service`
-  * Implemented get news by cryptocurrency id query
+  * Implemented get news by cryptocurrency id query, with ordering by date of publishing (`publishedAt` property)
   * Implemented get news by id query (not exported in the schema, but used by mutations)
   * Implemented create news mutation
   * Implemented update news mutation
@@ -16,6 +16,7 @@
   * Implemented fetching and pagination of news in cryptocurrency details page
   * Created components for handling news service mutations
   * Implemented input validation for create and update news mutations
+  * Added sanitization for `title` and `body` fields when creating/updating a new news card
 * Technical report
   * Considerations regarding the designed/reused RDF-based knowledge model(s)
   * Pragmatic use of external data/knowledge sources, plus several non-trivial SPARQL queries of interest
