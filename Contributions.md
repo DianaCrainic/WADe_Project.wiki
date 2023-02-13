@@ -38,9 +38,10 @@
   * Integrated delete cryptocurrency mutation in cryptocurrency card
   * Implemented searching on `symbol` field for the Cryptocurrencies page
   * Implemented sorting on `dateFounded` field for the Cryptocurrencies page
+  * Implemented date range filtering for the Cryptocurrencies page
 * `cryptocurrency-service`
   * Implemented get cryptocurrencies information query
-  * Update the queries for the searching and filtering options
+  * Updated the queries for the searching and filtering options
 * Technical report
   * Project progress with respect to the initial goals, requirements, and projected outcome
   * User guide of the developed solution
