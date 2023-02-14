@@ -15,7 +15,7 @@ Below are a few useful links:
 [3]: <https://trello.com/b/AFFzbTV6/wade-project-cryk>
 [4]: <https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/cryk_technical_report.html>
 [5]: <https://github.com/DianaCrainic/WADe_Project/blob/main/technical_report/user_guide/user_guide.html>
-[6]: <https://www.youtube.com/watch?v=pmf_N8g0-Bo>
+[6]: <https://youtu.be/2B0OB0VQJNo>
 [7]: <https://tinyurl.com/cryk-main-page>
 [8]: <https://tinyurl.com/cryk-visualizations>
 
