@@ -17,6 +17,12 @@ type DistributionScheme {
     description: String
 }
 
+type PriceData {
+    currency: String!
+    timestamp: Float!
+    value: Float!
+}
+
 # https://doacc.github.io/doacc.xml#Cryptocurrency
 type Cryptocurrency {
     id: ID!
@@ -28,8 +34,13 @@ type Cryptocurrency {
     dateFounded: String
     source: String
     website: String
+    priceHistory: [PriceData!]!
     protectionScheme: ProtectionScheme
     distributionScheme: DistributionScheme
+}
+
+type CryptocurrenciesInfo {
+    totalCount: Int
 }
 
 input CreateCryptocurrencyInput {
@@ -59,12 +70,20 @@ type CryptoNews {
     id: ID!
     title: String! # https://schema.org/headline
     body: String! # https://schema.org/articleBody
+    publishedAt: String! # https://schema.org/datePublished
+    source: String # https://schema.org/url
     about: [ID!]! 
+}
+
+type CryptoNewsInfo {
+    totalCount: Int
 }
 
 input CreateCryptoNewsInput {
     title: String!
     body: String!
+    publishedAt: String!
+    source: String
     about: [ID!]!
 }
 
@@ -72,14 +91,18 @@ input UpdateCryptoNewsInput {
     id: ID!
     title: String
     body: String
+    publishedAt: String!
+    source: String
     about: [ID!]
 }
 
 type Query {
     cryptocurrency(id: ID!): Cryptocurrency!
-    cryptocurrencies(limit: Int, offset: Int): [Cryptocurrency!]!
+    cryptocurrencies(limit: Int, offset: Int, searchText: [String], sortOrder: String, startDate: String, endDate: String): [Cryptocurrency!]!
+    cryptocurrenciesInfo(searchText: [String], startDate: String, endDate: String): CryptocurrenciesInfo
 
-    cryptoNews(cryptocurrencyId: ID!): [CryptoNews!]!
+    cryptoNews(cryptocurrencyId: ID!, limit: Int, offset: Int): [CryptoNews!]!
+    cryptoNewsInfo(cryptocurrencyId: ID!): CryptoNewsInfo
 }
 
 type Mutation {
@@ -94,6 +117,8 @@ type Mutation {
 ```
 
 ## Usage Scenarios
+
+## GraphQL API usage scenarios
 
 ### Retrieve all details about a cryptocurrency with the given id
 
@@ -111,6 +136,11 @@ query GetAllDetailsAboutCryptocurrency($id: ID!) {
         dateFounded
         source
         website
+        priceHistory {
+            currency
+            timestamp
+            value
+        }
         protectionScheme {
             description
         }
@@ -144,6 +174,18 @@ query GetAllDetailsAboutCryptocurrency($id: ID!) {
             "dateFounded": "2015-06-07",
             "source": "https://github.com/EDGE-dev/EDGE",
             "website": null,
+            "priceHistory": [
+                {
+                    "currency": "USD",
+                    "timestamp": 1553299200000,
+                    "value": 136.0995360201361
+                },
+                {
+                    "currency": "USD",
+                    "timestamp": 1553385600000,
+                    "value": 137.19806866408575
+                }
+            ],
             "protectionScheme": {
                 "description": "Interest"
             },
@@ -164,6 +206,7 @@ query GetSomeDetailsAboutCryptocurrency($id: ID!) {
     cryptocurrency(id: $id) {
         symbol
         description
+        dateFounded
         distributionScheme {
             description
         }
@@ -187,6 +230,7 @@ query GetSomeDetailsAboutCryptocurrency($id: ID!) {
         "cryptocurrency": {
             "symbol": "EDGE",
             "description": "EDGE: A I2P-Centric Gaming Crypto-Currency v.1.0",
+            "dateFounded": "2015-06-07",
             "distributionScheme": {
                 "description": "Dissemination via proof of work"
             }
@@ -195,16 +239,17 @@ query GetSomeDetailsAboutCryptocurrency($id: ID!) {
 }
 ```
 
-### Retrieve cryptocurrencies in a paginated mode
+### Retrieve cryptocurrencies in a paginated mode, with filtering (if existent) and ordering
 
 #### Query
 
 ```graphql
 # the first page of 10 cryptocurrencies is displayed by default
-query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0) {
-    cryptocurrencies(limit: $limit, offset: $offset) {
+query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0, $searchText: [String], $sortOrder: String, $startDate: String, $endDate: String) {
+    cryptocurrencies(limit: $limit, offset: $offset, searchText: $searchText, sortOrder: $sortOrder, startDate: $startDate, endDate: $endDate) {
         symbol
         description
+        dateFounded
     }
 }
 ```
@@ -214,7 +259,8 @@ query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0) {
 ```json
 {
     "limit": 2,
-    "offset": 2
+    "offset": 2,
+    "sortOrder": "DESC"
 }
 ```
 
@@ -226,13 +272,45 @@ query GetPaginatedCryptocurrencies($limit: Int = 10, $offset: Int = 0) {
         "cryptocurrencies": [
             {
                 "symbol": "FIX",
-                "description": "block range coin rewards and 27 million total coins."
+                "description": "block range coin rewards and 27 million total coins.",
+                "dateFounded": "2015-06-07"
             },
             {
                 "symbol": "ICE",
-                "description": "DoA, relaunched by someone else and dead again."
+                "description": "DoA, relaunched by someone else and dead again.",
+                "dateFounded": "2011-06-07"
             }
         ]
+    }
+}
+```
+
+### Retrieve additional information about cryptocurrencies (here the number of), based on existing (if any) filters
+
+#### Query
+
+```graphql
+query GetNumberOfCryptocurrencies($searchText: [String], $startDate: String, $endDate: String) {
+    cryptocurrenciesInfo(searchText: $searchText, startDate: $startDate, endDate: $endDate)
+}
+```
+
+#### Variables
+
+```json
+{
+    "searchText": [ "eth" ]
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "cryptocurrenciesInfo" : {
+            "totalCount": 20
+        }
     }
 }
 ```
@@ -348,17 +426,73 @@ mutation RemoveCryptocurrency($id: ID!) {
     }
 }
 ```
-### Retrieve the news about a specific cryptocurrency
+
+### Retrieve the news about a specific cryptocurrency, in a paginated manner
 
 #### Query
 
 ```graphql
-query GetNewsAboutCryptocurrency($id: ID!) {
-    cryptoNews(cryptocurrencyId: $id) {
+query GetNewsAboutCryptocurrency($id: ID!, $limit: Int, $offset: Int) {
+    cryptoNews(cryptocurrencyId: $id, limit: $limit, offset: $offset) {
         id
         title
         body
+        publishedAt
+        source
         about
+    }
+}
+```
+
+#### Variables
+
+```json
+{
+    "id": "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f",
+    "limit": 2,
+    "offset": 0
+}
+```
+
+#### Result
+
+```json
+{
+    "data": {
+        "cryptoNews": [
+            {
+                "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
+                "title": "Crypto news title",
+                "body": "Crypto news body",
+                "publishedAt": "2021-11-09T19:00:00Z",
+                "source" : "https://a-beautiful-url.com",
+                "about": [
+                    "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
+                ]
+            },
+            {
+                "id": "http://schema.org/81f6ad2b-2363-4fae-bc26-c0af072de06f",
+                "title": "Breaking news title",
+                "body": "Breaking news body",
+                "publishedAt": "2020-11-09T19:00:00Z",
+                "source" : "https://a-beautiful-url.com",
+                "about": [
+                    "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
+                ]
+            }
+        ]
+    }
+}
+```
+
+### Retrieve additional information about the news of a specific cryptocurrency (here the number of)
+
+#### Query
+
+```graphql
+query GetNumberOfNewsForCryptocurrency($cryptocurrencyId: ID!) {
+    cryptoNewsInfo(cryptocurrencyId: $cryptocurrencyId) {
+        totalCount
     }
 }
 ```
@@ -376,24 +510,9 @@ query GetNewsAboutCryptocurrency($id: ID!) {
 ```json
 {
     "data": {
-        "cryptoNews": [
-            {
-                "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
-                "title": "Crypto news title",
-                "body": "Crypto news body",
-                "about": [
-                    "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
-                ]
-            },
-            {
-                "id": "http://schema.org/81f6ad2b-2363-4fae-bc26-c0af072de06f",
-                "title": "Breaking news title",
-                "body": "Breaking news body",
-                "about": [
-                    "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
-                ]
-            }
-        ]
+        "cryptoNewsInfo" : {
+            "totalCount": 10
+        }
     }
 }
 ```
@@ -408,6 +527,8 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
         id
         title
         body
+        publishedAt
+        source
         about
     }
 }
@@ -420,6 +541,8 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
     "cryptoNews": {
         "title": "Crypto news title",
         "body": "Crypto news body",
+        "publishedAt": "2020-11-09T19:00:00Z",
+        "source" : "https://a-beautiful-url.com",
         "about": [
             "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
         ]
@@ -436,6 +559,8 @@ mutation CreateCryptoNews($cryptoNews: CreateCryptoNewsInput!) {
             "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
             "title": "Crypto news title",
             "body": "Crypto news body",
+            "publishedAt": "2020-11-09T19:00:00Z",
+            "source" : "https://a-beautiful-url.com",
             "about": [
                 "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
             ]
@@ -454,6 +579,8 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
         id
         title
         body
+        publishedAt
+        source
         about
     }
 }
@@ -465,7 +592,8 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
 {
     "cryptoNews": {
         "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
-        "title": "New title"
+        "title": "New title",
+        "source" : "https://another-beautiful-url.com"
     }
 }
 ```
@@ -479,6 +607,8 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
             "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
             "title": "New title",
             "body": "Crypto news body",
+            "publishedAt": "2022-11-09T19:00:00Z", // new date & time
+            "source" : "https://another-beautiful-url.com",
             "about": [
                 "http://purl.org/net/bel-epa/doacc#D0016a183-ba27-4f55-bb91-25a81e70754f"
             ]
@@ -495,8 +625,6 @@ mutation UpdateCryptoNews($cryptoNews: UpdateCryptoNewsInput!) {
 mutation RemoveCryptoNews($id: ID!) {
     removeCryptoNews(id: $id) {
         id
-        title
-        body
     }
 }
 ```
@@ -515,9 +643,7 @@ mutation RemoveCryptoNews($id: ID!) {
 {
     "data": {
         "removeCryptoNews": {
-            "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5",
-            "title": "New title",
-            "body": "Crypto news body"
+            "id": "http://schema.org/643f3c60-30ee-4cbc-ab75-dfd4a3467af5"
         }
     }
 }
